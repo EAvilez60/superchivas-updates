@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
-  "url": "https://github.com/EAvilez60/superchivas-updates/releases/download/v2.1/SuperChivas.v2.1.zip",
-  "cambios": "-Modulo de Caducidades , inicio de App-Web mediante QR."
+  "version": "2.2",
+  "url": "https://github.com/EAvilez60/superchivas-updates/releases/download/v2.2/SuperChivas.v2.2.zip",
+  "cambios": "-Se Agrego Modulo de Inventario por slots para Escritorio y App Web."
 }
